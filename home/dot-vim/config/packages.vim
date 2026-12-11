@@ -25,7 +25,7 @@ def g:PackInit()
 
   # UI / Tools
   minpac#add('https://github.com/vim-fuzzbox/fuzzbox.vim.git', {
-    rev: '275b98aaa1cdd76d9ec14184d863e7526b5d9020',
+    rev: '1a2c5b0bd322698c88cc0a718af116cac963e101',
   })
   minpac#add('https://github.com/mattn/emmet-vim.git', {
     rev: '92ef2f74f4093edc99db5e9e4cf7e40116a85bd6',
@@ -49,7 +49,7 @@ def g:PackInit()
 
   # LSP / Completion
   minpac#add('https://github.com/yegappan/lsp.git', {
-    rev: '96dec727d06c649e654b1926b02713571ed56888',
+    rev: 'c6bf81c9e28c47fd8b16a358376db447ed4577ae',
   })
 
   # Snippet
